@@ -1,6 +1,6 @@
 # FastAPI PostgreSQL 权限认证后端
 
-这是一个面向开发实习作品集整理的后端 API 项目，基于 FastAPI 和 PostgreSQL 搭建，重点展示认证授权、数据库迁移、Docker 本地运行和自动化测试能力。
+这是一个后端 API 项目，基于 FastAPI 和 PostgreSQL 搭建，重点展示认证授权、数据库迁移、Docker 本地运行和自动化测试能力。
 
 ## 项目亮点
 
